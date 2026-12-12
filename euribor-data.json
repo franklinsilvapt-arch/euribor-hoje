@@ -1,13 +1,7 @@
 {
-  "dataReferencia": "9 de dezembro de 2026",
+  "dataReferencia": "10 de dezembro de 2026",
   "fonte": "Diario: euribor-rates.eu (EMMI, 24h). Medias mensais: Banco de Portugal (BPstat).",
   "serie": [
-    {
-      "d": "07/10/2026",
-      "m3": 2.636,
-      "m6": 2.947,
-      "m12": 3.194
-    },
     {
       "d": "08/10/2026",
       "m3": 2.642,
@@ -271,6 +265,12 @@
       "m3": 2.776,
       "m6": 3.113,
       "m12": 3.296
+    },
+    {
+      "d": "10/12/2026",
+      "m3": 2.812,
+      "m6": 3.105,
+      "m12": 3.281
     }
   ],
   "historico": [
