@@ -11,7 +11,7 @@
     "mes": "janeiro de 2027",
     "ano": 2027,
     "mesNum": 1,
-    "origem": "calculada"
+    "origem": "igcp"
   },
   "historico": [
     {
@@ -82,10 +82,10 @@
     {
       "ym": "2027-01",
       "taxa": 2.5,
-      "origem": "calculada"
+      "origem": "igcp"
     }
   ],
-  "atualizadoEm": "2026-12-25T23:07:13Z",
+  "atualizadoEm": "2026-12-31T23:48:15Z",
   "fonte": "https://www.igcp.pt/pt/aforristas/produtos-de-aforro/certificados-de-aforro",
   "regra": "https://files.dre.pt/1s/2023/06/10702/0000200003.pdf"
 }
