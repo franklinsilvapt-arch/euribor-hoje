@@ -1,18 +1,12 @@
 {
   "atual": {
     "taxa": 2.5,
-    "mes": "dezembro de 2026",
-    "ano": 2026,
-    "mesNum": 12,
-    "origem": "igcp"
-  },
-  "proxima": {
-    "taxa": 2.5,
     "mes": "janeiro de 2027",
     "ano": 2027,
     "mesNum": 1,
     "origem": "igcp"
   },
+  "proxima": null,
   "historico": [
     {
       "ym": "2025-12",
@@ -85,7 +79,7 @@
       "origem": "igcp"
     }
   ],
-  "atualizadoEm": "2026-12-31T23:48:15Z",
+  "atualizadoEm": "2027-01-01T23:56:22Z",
   "fonte": "https://www.igcp.pt/pt/aforristas/produtos-de-aforro/certificados-de-aforro",
   "regra": "https://files.dre.pt/1s/2023/06/10702/0000200003.pdf"
 }
